@@ -52,12 +52,12 @@ Calamity tiene dieciséis; alcanzan **seis**, dibujados con cubos y láminas com
 
 | Enemigo | Dónde | Idea |
 | --- | --- | --- |
-| <img src="https://calamitymod.wiki.gg/images/Astral_Slime.png?4b754a" width="24" height="24"> Slime Astral | Cráter e islas | El básico. Slime vanilla recoloreado |
+| Slime Astral | Cráter e islas | El básico. Slime vanilla recoloreado |
 | Mantis Astral | Cráter e islas | Salta y corta |
-| <img src="https://calamitymod.wiki.gg/images/Nova.png?95850e" width="24" height="24"> Nova | Islas | Vuela, se acerca y explota |
-| <img src="https://calamitymod.wiki.gg/images/Astralachnea.png?72d9cd" width="24" height="24"> Astralachnea | Islas | Araña que trepa y escupe |
-| <img src="https://calamitymod.wiki.gg/images/Hadarian.png?46a1be" width="24" height="24"> Hadarian | Islas | Vuela y dispara |
-| <img src="https://calamitymod.wiki.gg/images/Atlas.png?41f8c5" width="24" height="24"> Atlas | Islas grandes | Cuerpo a cuerpo pesado, casi un minijefe |
+| Nova | Islas | Vuela, se acerca y explota |
+| Astralachnea | Islas | Araña que trepa y escupe |
+| Hadarian | Islas | Vuela y dispara |
+| Atlas | Islas grandes | Cuerpo a cuerpo pesado, casi un minijefe |
 
 ## Equipo
 

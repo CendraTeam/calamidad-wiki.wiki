@@ -15,8 +15,6 @@ sus golpes), salvo que quede alguien más a menos de 32 bloques. También se va 
 cargarse si estuvo más de 30 s descargado.
 
 ## Rey Slime
-<img src="https://terraria.wiki.gg/images/Map_Icon_King_Slime.png?562680" width="48" height="48">
-
 El primer jefe (King Slime de Terraria), con la IA que le da Calamity (`NPCs/VanillaNPCAIOverrides/Bosses/KingSlimeAI.cs`).
 
 **Modelo:** el **slime vanilla**, con sus dos capas (el cubo de adentro con ojos y boca, y la capa traslúcida de
@@ -42,8 +40,6 @@ esquinas, un rubí grande al frente, esmeraldas y zafiros que brillan. Se aplast
   de Calamity. La corona y la bolsa usan sus sprites de Terraria.
 
 ## Desert Scourge
-<img src="https://calamitymod.wiki.gg/images/Desert_Scourge_map.png?490817" width="48" height="48">
-
 El segundo jefe de Calamity: un gusano gigante del desierto, con modelo propio (cabeza con
 mandíbulas, segmentos con púas y cola). Su IA sigue `NPCs/DesertScourge/DesertScourgeHead.cs`.
 
@@ -88,8 +84,6 @@ mandíbulas, segmentos con púas y cola). Su IA sigue `NPCs/DesertScourge/Desert
 - **Música:** su tema original con el pack privado.
 
 ## Almeja Gigante
-<img src="https://calamitymod.wiki.gg/images/Giant_Clam_map.png?9347bd" width="48" height="48">
-
 El jefe del Mar Hundido de Calamity (Giant Clam, `NPCs/SunkenSea/GiantClam.cs`), justo después del Desert Scourge.
 Vive en las **Madrigueras del [Mar Hundido](Mar-Hundido)** y en el fondo de los **océanos tibios y tibios
 templados**.
@@ -119,8 +113,6 @@ perla. La tapa se abre como una bisagra.
 - **Pack privado:** la concha toma la paleta de su sprite de Calamity, y los accesorios, sus sprites.
 
 ## Ojo de Cthulhu
-<img src="https://terraria.wiki.gg/images/Map_Icon_Eye_of_Cthulhu_%28first_form%29.png?1b90a8" width="48" height="48">
-
 El segundo jefe de Terraria (*Eye of Cthulhu*), con la IA que le da Calamity
 (`NPCs/VanillaNPCAIOverrides/Bosses/EyeOfCthulhuAI.cs`). Es de noche: al amanecer se va volando.
 
@@ -165,8 +157,6 @@ El segundo jefe mecánico (*The Twins*): dos ojos de metal que pelean juntos. Su
 - **Botín:** una sola bolsa por jugador, del último en caer, con **Almas de la Vista** y **Lingotes Sagrados**.
 
 ## Esqueletron Mayor
-<img src="https://terraria.wiki.gg/images/Map_Icon_Skeletron_Prime.png?6176b4" width="48" height="48">
-
 El tercer jefe mecánico (*Skeletron Prime*): una calavera de metal con cuatro brazos articulados. Su IA sigue
 `NPCs/VanillaNPCAIOverrides/Bosses/SkeletronPrimeAI.cs`, adaptada a Bedrock.
 - **Invocación:** la **Calavera Mecánica**, de noche, en el Overworld y en modo difícil.
@@ -178,8 +168,6 @@ El tercer jefe mecánico (*Skeletron Prime*): una calavera de metal con cuatro b
 - **De día** se enfurece. **Botín:** **Almas del Terror** y **Lingotes Sagrados**.
 
 ## Crabulon
-<img src="https://calamitymod.wiki.gg/images/Crabulon_map.png?fd78c5" width="48" height="48">
-
 Uno de los primeros jefes de Calamity, después del Desert Scourge. Su IA sigue `NPCs/Crabulon/Crabulon.cs`.
 
 **Excava (propio de Calamidad):** si pasa 3 s sin verte o se traba contra las paredes, ruge, se agacha y abre un túnel de su
@@ -234,8 +222,6 @@ brillan en la oscuridad. La textura está pintada al estilo de los mobs vanilla 
   Si murió en Revengeance o Muerte, también trae la **Raíz de Plasma Fúngica**.
 
 ## Cerebro de Cthulhu
-<img src="https://terraria.wiki.gg/images/Map_Icon_Brain_of_Cthulhu.png?16b3e8" width="48" height="48">
-
 El jefe del [Carmesí](Carmesi) (*Brain of Cthulhu* de Terraria), con lo esencial de la IA de Calamity 2.2.2
 (`NPCs/VanillaNPCAIOverrides/Bosses/BrainOfCthulhu`, que tiene una docena de ataques).
 
@@ -287,8 +273,6 @@ garras grises como mandíbulas y ojos naranjas (el mismo modelo en tres tamaños
 - **Pack privado:** la Colmena y los gusanos toman la paleta de sus sprites de Calamity; los ítems, sus sprites.
 
 ## Abeja Reina
-<img src="https://terraria.wiki.gg/images/Map_Icon_Queen_Bee.png?fb556e" width="48" height="48">
-
 El jefe de la jungla de Terraria (*Queen Bee*, con la IA de Calamity: `NPCs/VanillaNPCAIOverrides/Bosses/QueenBeeAI.cs`),
 después de los Perforadores.
 
@@ -317,8 +301,6 @@ grandes, alas claras, un aguijón oscuro y una **corona** dorada (unos 3 bloques
 - **Pack privado:** toma la paleta de su sprite de Terraria.
 
 ## Esqueletron
-<img src="https://terraria.wiki.gg/images/Map_Icon_Skeletron.png?e9491e" width="48" height="48">
-
 El guardián de la mazmorra de Terraria (*Skeletron*, con la IA de Calamity: `SkeletronAI.cs`), después de la Abeja
 Reina.
 
@@ -343,8 +325,6 @@ cabeza da vueltas sobre sí misma.
 - **Pack privado:** las manos toman la paleta de su sprite de Terraria; la cabeza conserva la calavera vanilla.
 
 ## Slime God
-<img src="https://calamitymod.wiki.gg/images/Slime_God_Core_map.png?31e484" width="48" height="48">
-
 El último jefe de Calamity antes del Muro de Carne (*The Slime God*, `NPCs/SlimeGod/`): el **Núcleo** y sus dos
 **Paladines**, el Ebonian y el Crimulan.
 
@@ -372,8 +352,6 @@ oscuro con dos ojos celestes y un anillo de gel que gira.
 - **Pack privado:** toma la paleta de sus sprites de Calamity.
 
 ## Muro de Carne
-<img src="https://terraria.wiki.gg/images/Map_Icon_Wall_of_Flesh.png?670a42" width="48" height="48">
-
 El puente al modo difícil de Terraria (*Wall of Flesh*). En Terraria es una pared que cruza el Inframundo y te
 persigue; en tres dimensiones una pared se rodea, así que aquí es un **anillo de carne que se cierra** alrededor de los
 jugadores.
@@ -414,8 +392,6 @@ jugadores.
 - **Pack privado:** la paleta de sus sprites de Terraria.
 
 ## Cryogen
-<img src="https://calamitymod.wiki.gg/images/Cryogen_map.png?a96d3d" width="48" height="48">
-
 El tercer jefe de Calamity: un cubo de hielo vivo que vuela sobre la nieve, con un escudo de esquirlas
 que lo vuelve invulnerable. Su IA sigue `NPCs/Cryogen/Cryogen.cs`.
 
@@ -467,8 +443,6 @@ que lo vuelve invulnerable. Su IA sigue `NPCs/Cryogen/Cryogen.cs`.
 - **Música:** su tema original con el pack privado.
 
 ## Aquatic Scourge
-<img src="https://calamitymod.wiki.gg/images/Aquatic_Scourge_map.png?1cdd2d" width="48" height="48">
-
 Un gusano marino enorme de escamas turquesa, con colmillos curvos de hueso. Sus segmentos alternan uno
 con aletas de hueso y uno liso. Su IA sigue `NPCs/AquaticScourge`. En Calamity vive en el Mar
 Sulfúrico, y aquí también: en el [Mar Sulfúrico](Mar-Sulfurico).
@@ -499,8 +473,6 @@ Sulfúrico, y aquí también: en el [Mar Sulfúrico](Mar-Sulfurico).
 - **Música:** su tema original con el pack privado.
 
 ## Brimstone Elemental
-<img src="https://calamitymod.wiki.gg/images/Brimstone_Elemental_map.png?126e5b" width="48" height="48">
-
 La elemental del azufre: una mujer de piel carmesí y pelo de llamas que emerge de un nido de rocas,
 con cristales de azufre colgando abajo. Su IA sigue `NPCs/BrimstoneElemental/BrimstoneElemental.cs`. En
 Calamity vive en los Riscos de Azufre del Infierno; aquí también, en los **Riscos de Azufre** del Nether
@@ -541,8 +513,6 @@ basalto** también sirven, para el Nether que ya exploraste antes de que existie
 
 
 ## El Destructor
-<img src="https://terraria.wiki.gg/images/Map_Icon_The_Destroyer.png?afef19" width="48" height="48">
-
 El primer jefe mecánico de Terraria (*The Destroyer*), con la IA de Calamity: un **gusano de metal gigante**, el más
 grande y largo de todos (44, 52 o 60 segmentos según el modo, cada uno más grande que los del Aquatic Scourge).
 
@@ -583,16 +553,14 @@ los vanilla (Guardián Anciano, Wither, Dragón del End y Warden).
 | Wither | Plaguebringer Goliath: negra, con la cara de su calavera (ojos y dientes de su textura) y su columna de hueso (sin la antena) | estrella del Nether, 2–4 rosas marchitas; 1 de 7: cráneo de esqueleto wither | Celda de Combustible Estelar |
 | Dragón del End | Signus: negra con escamas grises, ojos magenta y dos cuernos arriba | 2–4 alientos de dragón, 2–4 caparazones de shulker, 4–8 perlas de ender; 1 de 7: cabeza de dragón | Contenedor de Rayo Rojo |
 | Warden | Polterghast | catalizador de sculk, 1–3 fragmentos de eco; 20 %: fragmento de disco | Ectocorazón |
-| <img src="https://calamitymod.wiki.gg/images/Cryogen_map.png?a96d3d" width="24" height="24"> Cryogen | la suya (Cryogen) | 10–12 Esencias de Eleum, el Alud o el Arco de Escarcha, la Piedra Criogénica o la Bengala Helada, 4–8 de hielo azul | — |
-| <img src="https://calamitymod.wiki.gg/images/Aquatic_Scourge_map.png?1cdd2d" width="24" height="24"> Aquatic Scourge | la suya | la Plaga de los Mares o el Electrocutor Submarino, el Emblema Acuático, 1 de 3: la Espina Corrosiva, prismarina, nautilos; 20 %: corazón del mar | — |
-| <img src="https://calamitymod.wiki.gg/images/Brimstone_Elemental_map.png?126e5b" width="24" height="24"> Brimstone Elemental | la suya | 10–12 Esencias del Caos, la Lanza de Azufre, el Caparazón Lamido por Llamas, 1 de 3: la Piedra Rosa, crema de magma, varas de blaze | — |
+| Cryogen | la suya (Cryogen) | 10–12 Esencias de Eleum, el Alud o el Arco de Escarcha, la Piedra Criogénica o la Bengala Helada, 4–8 de hielo azul | — |
+| Aquatic Scourge | la suya | la Plaga de los Mares o el Electrocutor Submarino, el Emblema Acuático, 1 de 3: la Espina Corrosiva, prismarina, nautilos; 20 %: corazón del mar | — |
+| Brimstone Elemental | la suya | 10–12 Esencias del Caos, la Lanza de Azufre, el Caparazón Lamido por Llamas, 1 de 3: la Piedra Rosa, crema de magma, varas de blaze | — |
 
 El huevo del Dragón no es botín y sigue apareciendo como siempre. Si al Dragón no le pegó nadie, la
 bolsa la reciben todos los que estén en el End.
 
 ## Reina Slime
-<img src="https://terraria.wiki.gg/images/Map_Icon_Queen_Slime.png?3ee22f" width="48" height="48">
-
 La primera jefa del modo difícil después del Muro de Carne: 1750 de vida. Se invoca en el Overworld con el **Cristal de
 Gelatina** (amatista, bolas de slime y un Alma de Luz); sin el bioma Sagrado de Terraria, sirve en cualquier lugar.
 
@@ -605,8 +573,6 @@ Su bolsa trae la **Gelatina Volátil** (accesorio: cada 2,5 s dispara gel al mon
 (te teletransporta hasta donde se engancha, a 30 bloques), la **Silla de Gelatina** (montura que rebota), Almas de Luz, amatista y bolas de slime.
 
 ## Plantera
-<img src="https://terraria.wiki.gg/images/Map_Icon_Plantera_%28first_form%29.png?82259e" width="48" height="48">
-
 El jefe que cierra los mecánicos: 2680 de vida. Se invoca en la **jungla** con el **Bulbo de Plantera** (las tres almas de los
 mecánicos, un Lingote Sagrado, lianas y un retoño de la jungla), después de vencer a los tres.
 
@@ -625,8 +591,6 @@ mecánicos, un Lingote Sagrado, lianas y un retoño de la jungla), después de v
 Su bolsa trae el **Sembrador** (espada que suelta esporas al golpear), el **Saco de Esporas** (accesorio) y Clorofita en Bruto.
 
 ## Eco de Ashka
-<img src="https://calamitymod.wiki.gg/images/Calamitas_Clone.png?e73d5e" width="48" height="48">
-
 El reemplazo de la Calamitas Clone ([Lore](Lore)): 2720 de vida. Se invoca **de noche**, junto a un **portal en ruinas** (a 12 bloques de su
 obsidiana llorona), con el **Eco Encendido**, tras vencer a Plantera.
 
@@ -639,20 +603,14 @@ obsidiana llorona), con el **Eco Encendido**, tras vencer a Plantera.
 Su bolsa trae la **Hoja de Ceniza** (espada de 22 que prende fuego), la primera **Nota de Vorhal**, **Ceniza de Eco**, fragmentos de eco y experiencia.
 
 ## Astrum Aureus
-<img src="https://calamitymod.wiki.gg/images/Astrum_Aureus.png?8a2889" width="48" height="48">
-
 La máquina que Maese Dorn mandó a investigar la infección: 2850 de vida. Se invoca **en el cráter del meteorito** con la **Baliza Astral**, tras vencer al Golem. Salta hacia ti y
 cae con una onda de **Rayos Estelares**; entre saltos dispara un abanico. A media vida salta más seguido. Su bolsa trae Astral en Bruto y Polvo Estelar.
 
 ## Astrum Deus
-<img src="https://calamitymod.wiki.gg/images/Astrum_Deus.png?d668b1" width="48" height="48">
-
 El gusano que guardaba las estrellas, infectado: 3800 de vida. Se invoca **en el Cadáver Estelar** con los **Restos Celestes**, tras vencer a Astrum Aureus. Te persigue entre
 las islas y dispara Rayos Estelares; bajo la mitad de vida es más rápido y sus segmentos sueltan **minas estelares**, que frenan, quedan quietas y estallan si te acercas. A **media vida se parte en dos**: frena 2 segundos y dos gusanos más cortos te encierran desde lados opuestos, con una sola barra de vida. Su bolsa trae Lingotes Astrales, Polvo Estelar y una estrella del Nether.
 
 ## Plaguebringer Goliath
-<img src="https://calamitymod.wiki.gg/images/Plaguebringer_Goliath_map.png?c1a4bc" width="48" height="48">
-
 La abeja de guerra de Maese Dorn que la plaga corrompió (diseño propio): 3100 de vida, después del Golem. Se invoca **en la jungla** con la
 **Colmena Infectada** (4 Celdas de Plaga y un bloque de panal), solo si ya cayó el Golem. Fuera de la jungla se enfurece: todo va más rápido.
 
@@ -668,8 +626,6 @@ La abeja de guerra de Maese Dorn que la plaga corrompió (diseño propio): 3100 
 resistente; al morir su tanque queda flotando como una nube tóxica). Los dos sueltan Celdas de Plaga.
 
 ## Golem
-<img src="https://terraria.wiki.gg/images/Map_Icon_Golem.png?c525a1" width="48" height="48">
-
 El ídolo del [Templo de la Jungla](Paso-Vernal-y-Colmenas#templo-de-la-jungla): 2750 de vida. Se despierta usando una **Celda de
 Energía Lihzahrd** en el Altar del centro del templo.
 

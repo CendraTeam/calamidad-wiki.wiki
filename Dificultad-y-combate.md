@@ -70,7 +70,7 @@ Daño por golpe (vida de 20; las frutas de vida suben el máximo hasta 36):
 | Zombi (4) | sin armadura | 4 | 4,8 | 5,6 |
 | Zombi (4) | diamante + Protección IV | 0,3 | 1,1 | 1,9 |
 | Cráneo del Wither (8) | diamante + Protección IV | 0,8 | 2,5 | 4,4 |
-| <img src="https://calamitymod.wiki.gg/images/Crabulon_map.png?fd78c5" width="24" height="24"> Crabulon (6) | hierro | 3,1 | 5,0 | 6,7 |
+| Crabulon (6) | hierro | 3,1 | 5,0 | 6,7 |
 | Dragón (15) | diamante + Protección IV | 1,9 | 5,3 | 9,1 |
 
 ### Ataques nuevos de los jefes vanilla (Rev/Muerte)
