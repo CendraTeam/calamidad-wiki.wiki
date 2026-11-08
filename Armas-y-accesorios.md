@@ -18,7 +18,7 @@ Los proyectiles de las armas del jugador vuelan según su tipo:
 - **Pesados** (Cañón Tóxico Flak): arco marcado y estallan al tocar algo.
 
 ## Escarbadesiertos
-<img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/scourge_of_the_desert.png" width="48" height="48">
+<img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/Items/Weapons/Rogue/ScourgeoftheDesert.png" height="48">
 
 Es el arma que suelta el Desert Scourge (*Scourge of the Desert*). Funciona como un **tridente**, pero
 más fuerte. Tiene modelo propio sobre la base del tridente vanilla: un asta oscura con anillos de hueso
@@ -36,7 +36,7 @@ animaciones del tridente para sostenerla, cargarla y lanzarla.
   - **Canalización:** durante una tormenta, invoca un rayo sobre el enemigo alcanzado.
 
 ## Hacha Lágrima
-<img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/teardrop_cleaver.png" width="48" height="48">
+<img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/Items/Weapons/Melee/TeardropCleaver.png" height="48">
 
 El arma que suma Calamity al Ojo de Cthulhu (*Teardrop Cleaver*). Una cuchilla de 7 de daño (como una espada de
 hierro), 1300 de durabilidad, que se repara con Lentes. **Cada golpe da *Tristeza Temporal***: el enemigo va más
@@ -68,7 +68,7 @@ En Terraria los corazones también sueltan el Sepulturero (un mosquete) y el Cor
 están en el ROADMAP.
 
 ## Escudo de Cthulhu
-<img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/shield_of_cthulhu.png" width="48" height="48">
+<img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/shield_of_cthulhu.png" height="48">
 
 El escudo del Ojo de Cthulhu (*Shield of Cthulhu*, de Terraria), con modelo propio. Se lleva en la mano:
 - **Agachado bloquea** como un escudo vanilla: tras un cuarto de segundo, frena todo golpe de una entidad o proyectil que
@@ -81,7 +81,7 @@ El escudo del Ojo de Cthulhu (*Shield of Cthulhu*, de Terraria), con modelo prop
   daño, y también Irrompibilidad y Reparación. 1800 de durabilidad; se repara con Lentes.
 
 ## Garras Miceliales
-<img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/mycelial_claws.png" width="48" height="48">
+<img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/mycelial_claws.png" height="48">
 
 Es el arma que suelta Crabulon (*Mycelial Claws*). Son unas garras cuerpo a cuerpo de 7 de daño
 (como una espada de diamante). Se encantan con todo lo de espada: Filo, Castigo, Perdición de los
@@ -95,7 +95,7 @@ y premia pelear de cerca. Aparece en la HUD mientras está activo.
 - **Música:** su tema original suena si tienes el pack privado y la música activada.
 
 ## Alud
-<img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/avalanche.png" width="48" height="48">
+<img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/Items/Weapons/Melee/Avalanche.png" height="48">
 
 El espadón de hielo de Cryogen (*Avalanche*). Hace 12 de daño, tiene 2800 de durabilidad y se repara con
 Esencia de Eleum. Como en Calamity, **al golpear deja 4 bombas de hielo** alrededor del enemigo, que
@@ -103,7 +103,7 @@ revientan al rato: 3 de daño de hielo y Lentitud a los monstruos cercanos (nunc
 tanda cada 0,75 s.
 
 ## Arco de Escarcha
-<img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/hoarfrost_bow.png" width="48" height="48">
+<img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/Items/Weapons/Ranged/HoarfrostBow.png" height="48">
 
 El arco de Cryogen (*Hoarfrost Bow*). Se usa **como el arco vanilla**: se mantiene el clic derecho para tensarlo (vas
 más lento) y dispara al soltar, más fuerte cuanto más lo tensaste (un toque no dispara). Saca **dos Flechas de Niebla**
@@ -118,14 +118,14 @@ Acepta los **encantamientos del arco**: Poder (+25 % de daño por nivel, más 25
 al enemigo) e Infinidad (necesita una flecha, pero no la gasta), además de Irrompibilidad y Reparación.
 
 ## Espada de Azufre
-<img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/brimstone_sword.png" width="48" height="48">
+<img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/Items/Weapons/Melee/BrimstoneSword.png" height="48">
 
 La espada de los Riscos (*Brimstone Sword*), hecha con Núcleos Impíos. Hace 11 de daño, tiene 2500 de
 durabilidad y se repara con Núcleos Impíos. **Al golpear, el enemigo se prende fuego 5 s y estalla una
 explosión de azufre** más grande que la de la Lanza (4 de daño y fuego en 3 bloques), una vez cada 0,6 s.
 
 ## Lanza de Azufre
-<img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/brimlance.png" width="48" height="48">
+<img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/Items/Weapons/Melee/Brimlance.png" height="48">
 
 La lanza del Brimstone Elemental (*Brimlance*). Hace 9 de daño, tiene 2031 de durabilidad y se repara con
 Esencia del Caos. Usa la **estocada y carga de la lanza Bedrock**, sus encantamientos y un alcance máximo de 4,5
@@ -134,7 +134,7 @@ de arma. **Al golpear, el enemigo se prende fuego y estalla en llamas de azufre*
 los monstruos de alrededor (3 de daño y fuego). Hace una explosión cada 0,75 s.
 
 ## Plaga de los Mares
-<img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/scourge_of_the_seas.png" width="48" height="48">
+<img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/Items/Weapons/Rogue/ScourgeoftheSeas.png" height="48">
 
 La jabalina del Aquatic Scourge (*Scourge of the Seas*). Como el Escarbadesiertos, se maneja como un
 **tridente** (cargar y soltar; acepta Lealtad, Propulsión, Empalamiento y Canalización) y tiene modelo
@@ -142,7 +142,7 @@ propio sobre su base: una hoja ancha de bronce con una gema turquesa. Hace 9 de 
 **envenena** y deja una **nube de veneno** que daña a los monstruos.
 
 ## Electrocutor Submarino
-<img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/submarine_shocker.png" width="48" height="48">
+<img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/Items/Weapons/Melee/SubmarineShocker.png" height="48">
 
 La espada eléctrica del Aquatic Scourge (*Submarine Shocker*). Hace 13 de daño y, al golpear, **una descarga
 salta** a hasta 3 monstruos cercanos (3 de daño, el doble si están en el agua).
@@ -200,7 +200,7 @@ Torrencial** (llama o corta la lluvia), el **Anuro Negro** (burbujas y plancton 
 las casillas de accesorio o en la segunda mano.
 
 ## Slime God (Calamity)
-<img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/NPCs/SlimeGod/SlimeGodCore_Head_Boss.png" width="48" height="48"> <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/render_slime_god.png" height="160">
+<img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/NPCs/SlimeGod/SlimeGodCore_Head_Boss.png" height="48"> <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/render_slime_god.png" height="160">
 
 Sus armas (el Bláster Sobrecargado y los tomos Abisal y Sobrenatural) se sacaron: lo mágico tipo grimorio y las pistolas
 no encajan en Minecraft. De él queda el Gel Purificado para la [Armadura de Estatigel](Armaduras-y-monturas).
@@ -259,7 +259,7 @@ Con Lingotes de Paladio, en la **Forja Infernal** ([Recetas](Recetas#modo-difíc
   Poder, Empuje y Fuego). Se tensa como un arco y dispara al soltar.
 
 ## Paraguas (Terraria)
-<img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/umbrella.png" width="48" height="48">
+<img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/umbrella.png" height="48">
 
 Arma de 4 (14 en Terraria) que sale de las cajas de madera y, más rara, de los cofres de las islas flotantes. Mientras
 está **en la mano** (la principal o la segunda) **caes lento**, como con Caída Lenta, así que tampoco te hacés daño al
@@ -267,7 +267,7 @@ caer. Al guardarlo, el efecto se va enseguida. Tiene **modelo propio en la mano*
 gajos rojos y blancos por encima de la cabeza.
 
 ## Gancho de Agarre (Terraria)
-<img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/grappling_hook.png" width="48" height="48">
+<img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/grappling_hook.png" height="48">
 
 El *Grappling Hook*: con **clic derecho** lanzas la punta, que avanza hasta 18 bloques (en Terraria, 18,75). Si
 engancha un bloque, te **tira hacia él** y te deja **colgado** debajo; mientras cuelgas no acumulas daño de caída.
@@ -295,28 +295,28 @@ en esa fila: cuatro en el inventario y hasta cinco contando la segunda mano. El 
 
 | Accesorio | Jefe | Efecto |
 |---|---|---|
-| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/fungal_clump.png" width="24" height="24"> Grumo Fúngico | Crabulon | Unas **esporas** atacan solas al monstruo más cercano (hasta 10 bloques) cada 1,5 s, como su minion |
-| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/ocean_crest.png" width="24" height="24"> Cresta Oceánica | Desert Scourge | En el agua o **bajo la lluvia**: respiración acuática y Gracia del Delfín |
-| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/brain_of_confusion.png" width="24" height="24"> Cerebro de la Confusión | Cerebro de Cthulhu | Al **recibir un golpe**, los monstruos a menos de 8 bloques quedan **confundidos** 3 s (Lentitud II y Debilidad). Una vez cada 2 s |
-| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/bloody_worm_tooth.png" width="24" height="24"> Diente de Gusano Sangriento | Perforadores | **+10 % de daño cuerpo a cuerpo** y un 5 % menos de daño recibido (sus 2 de defensa) |
-| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/lucky_horseshoe.png" width="24" height="24"> Herradura de la Suerte | cofres de las [islas flotantes](Islas-flotantes) | **Sin daño de caída** (Terraria) |
-| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/shiny_red_balloon.png" width="24" height="24"> Globo Rojo Brillante | cofres de las islas flotantes | **Saltas más alto** (Impulso II) |
-| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/skyline_wings.png" width="24" height="24"> Alas de Skyline | se craftean (Aerialita) | **Alas:** en el aire, **mantén el salto para volar** hacia arriba unos 2 s (el tiempo de vuelo, en la HUD); sin tiempo, mantenerlo **planea**. Al tocar el suelo o el agua se recarga. **Sin daño de caída.** En la segunda mano se ven en la espalda (en tercera persona) |
+| <img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/Items/Accessories/FungalClump.png" height="24"> Grumo Fúngico | Crabulon | Unas **esporas** atacan solas al monstruo más cercano (hasta 10 bloques) cada 1,5 s, como su minion |
+| <img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/Items/Accessories/OceanCrest.png" height="24"> Cresta Oceánica | Desert Scourge | En el agua o **bajo la lluvia**: respiración acuática y Gracia del Delfín |
+| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/brain_of_confusion.png" height="24"> Cerebro de la Confusión | Cerebro de Cthulhu | Al **recibir un golpe**, los monstruos a menos de 8 bloques quedan **confundidos** 3 s (Lentitud II y Debilidad). Una vez cada 2 s |
+| <img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/Items/Accessories/BloodyWormTooth.png" height="24"> Diente de Gusano Sangriento | Perforadores | **+10 % de daño cuerpo a cuerpo** y un 5 % menos de daño recibido (sus 2 de defensa) |
+| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/lucky_horseshoe.png" height="24"> Herradura de la Suerte | cofres de las [islas flotantes](Islas-flotantes) | **Sin daño de caída** (Terraria) |
+| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/shiny_red_balloon.png" height="24"> Globo Rojo Brillante | cofres de las islas flotantes | **Saltas más alto** (Impulso II) |
+| <img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/Items/Accessories/Wings/SkylineWings.png" height="24"> Alas de Skyline | se craftean (Aerialita) | **Alas:** en el aire, **mantén el salto para volar** hacia arriba unos 2 s (el tiempo de vuelo, en la HUD); sin tiempo, mantenerlo **planea**. Al tocar el suelo o el agua se recarga. **Sin daño de caída.** En la segunda mano se ven en la espalda (en tercera persona) |
 | Alas de Ángel, Alas de Demonio | se craftean en modo difícil (Almas del Vuelo de las [Wyvern](Islas-flotantes#wyvern), con Almas de Luz o de Noche) | **Alas:** como las de Skyline, pero con **3 s de vuelo**, suben más rápido y dan Velocidad mientras vuelas. Iguales entre sí, como en Terraria |
-| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/giant_pearl.png" width="24" height="24"> Perla Gigante | Almeja Gigante (1 de 3) | Los monstruos a menos de 7 bloques van **más lentos**, y bajo el agua ves (su luz) |
-| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/amidias_pendant.png" width="24" height="24"> Colgante de Amidias | Almeja Gigante (1 de 3) | Cada 2 s caen del cielo **2 Esquirlas de Prisma** sobre el monstruo más cercano (hasta 12 bloques), 3 de daño cada una |
-| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/cryo_stone.png" width="24" height="24"> Piedra Criogénica | Cryogen (o la Bengala) | Un **anillo de esquirlas de hielo con modelo y textura** sigue al portador y gira a su alrededor. Los monstruos cercanos reciben daño de hielo y Lentitud II; el anillo es visual y no bloquea golpes |
-| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/frost_flare.png" width="24" height="24"> Bengala Helada | Cryogen (o la Piedra) | **Inmunidad** a la Quemadura de Escarcha y al Escalofrío. Con más de la mitad de vida, +10 % de daño y tus golpes ralentizan; con menos, −15 % de daño recibido |
-| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/flame_licked_shell.png" width="24" height="24"> Caparazón Lamido por Llamas | Brimstone Elemental | Su **parada**: si te golpean mientras estás agachado, el golpe hace la mitad y **estallan llamas** que queman a los monstruos de alrededor (una vez cada 3 s) |
-| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/rose_stone.png" width="24" height="24"> Piedra Rosa | Brimstone Elemental (1 de 3) | Una pequeña elemental **dispara dardos de azufre** al monstruo más cercano cada 1,5 s |
-| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/aquatic_emblem.png" width="24" height="24"> Emblema Acuático | Aquatic Scourge | En el agua: **Poder del Conducto** (respirar, ver y picar bajo el agua) |
-| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/corrosive_spine.png" width="24" height="24"> Espina Corrosiva | Aquatic Scourge (1 de 3) | Algo más de velocidad y, al recibir un golpe, **3 nubes de veneno** que dañan a los monstruos. El agua del Mar Sulfúrico te envenena a la mitad de velocidad |
-| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/abyssal_diving_gear.png" width="24" height="24"> Equipo de Buceo Abisal | se craftea (casco de tortuga, corazón del mar, Escamas Sulfúricas y cristales de prismarina) | En el agua: respiración acuática, Gracia del Delfín y visión nocturna (la luz bajo el agua de Calamity). El agua del **Mar Sulfúrico** te envenena a la mitad de velocidad (en Calamity eso lo hace su mejora, el Traje de Buceo Abisal) |
-| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/warrior_emblem.png" width="24" height="24"> Emblema del Guerrero | Muro de Carne (1 de 4, uno de los cuatro) | **+15 % de daño cuerpo a cuerpo** |
-| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/ranger_emblem.png" width="24" height="24"> Emblema del Tirador | Muro de Carne | **+15 % de daño** con flechas y balas |
-| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/sorcerer_emblem.png" width="24" height="24"> Emblema del Hechicero | Muro de Carne | **+15 % de daño** con los demás proyectiles (las armas mágicas) |
-| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/rogue_emblem.png" width="24" height="24"> Emblema del Pícaro | Muro de Carne (de Calamity) | **+15 % de daño** con las jabalinas y el tridente |
-| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/slagsplitter_pauldron.png" width="24" height="24"> Hombrera Parteescoria | se craftea (Riscos de Azufre) | **Corriendo**, los monstruos que atropellas reciben un golpe (5 de daño), salen empujados y se prenden fuego |
+| <img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/Items/Accessories/GiantPearl.png" height="24"> Perla Gigante | Almeja Gigante (1 de 3) | Los monstruos a menos de 7 bloques van **más lentos**, y bajo el agua ves (su luz) |
+| <img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/Items/Accessories/AmidiasPendant.png" height="24"> Colgante de Amidias | Almeja Gigante (1 de 3) | Cada 2 s caen del cielo **2 Esquirlas de Prisma** sobre el monstruo más cercano (hasta 12 bloques), 3 de daño cada una |
+| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/cryo_stone.png" height="24"> Piedra Criogénica | Cryogen (o la Bengala) | Un **anillo de esquirlas de hielo con modelo y textura** sigue al portador y gira a su alrededor. Los monstruos cercanos reciben daño de hielo y Lentitud II; el anillo es visual y no bloquea golpes |
+| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/frost_flare.png" height="24"> Bengala Helada | Cryogen (o la Piedra) | **Inmunidad** a la Quemadura de Escarcha y al Escalofrío. Con más de la mitad de vida, +10 % de daño y tus golpes ralentizan; con menos, −15 % de daño recibido |
+| <img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/Items/Accessories/FlameLickedShell.png" height="24"> Caparazón Lamido por Llamas | Brimstone Elemental | Su **parada**: si te golpean mientras estás agachado, el golpe hace la mitad y **estallan llamas** que queman a los monstruos de alrededor (una vez cada 3 s) |
+| <img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/Items/Accessories/RoseStone.png" height="24"> Piedra Rosa | Brimstone Elemental (1 de 3) | Una pequeña elemental **dispara dardos de azufre** al monstruo más cercano cada 1,5 s |
+| <img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/Items/Accessories/AquaticEmblem.png" height="24"> Emblema Acuático | Aquatic Scourge | En el agua: **Poder del Conducto** (respirar, ver y picar bajo el agua) |
+| <img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/Items/Accessories/CorrosiveSpine.png" height="24"> Espina Corrosiva | Aquatic Scourge (1 de 3) | Algo más de velocidad y, al recibir un golpe, **3 nubes de veneno** que dañan a los monstruos. El agua del Mar Sulfúrico te envenena a la mitad de velocidad |
+| <img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/Items/Accessories/AbyssalDivingGear.png" height="24"> Equipo de Buceo Abisal | se craftea (casco de tortuga, corazón del mar, Escamas Sulfúricas y cristales de prismarina) | En el agua: respiración acuática, Gracia del Delfín y visión nocturna (la luz bajo el agua de Calamity). El agua del **Mar Sulfúrico** te envenena a la mitad de velocidad (en Calamity eso lo hace su mejora, el Traje de Buceo Abisal) |
+| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/warrior_emblem.png" height="24"> Emblema del Guerrero | Muro de Carne (1 de 4, uno de los cuatro) | **+15 % de daño cuerpo a cuerpo** |
+| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/ranger_emblem.png" height="24"> Emblema del Tirador | Muro de Carne | **+15 % de daño** con flechas y balas |
+| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/sorcerer_emblem.png" height="24"> Emblema del Hechicero | Muro de Carne | **+15 % de daño** con los demás proyectiles (las armas mágicas) |
+| <img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/Items/Accessories/RogueEmblem.png" height="24"> Emblema del Pícaro | Muro de Carne (de Calamity) | **+15 % de daño** con las jabalinas y el tridente |
+| <img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/Items/Accessories/SlagsplitterPauldron.png" height="24"> Hombrera Parteescoria | se craftea (Riscos de Azufre) | **Corriendo**, los monstruos que atropellas reciben un golpe (5 de daño), salen empujados y se prenden fuego |
 
 ## Criterio de adaptación de armas
 

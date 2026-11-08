@@ -70,7 +70,7 @@ Daño por golpe (vida de 20; las frutas de vida suben el máximo hasta 36):
 | Zombi (4) | sin armadura | 4 | 4,8 | 5,6 |
 | Zombi (4) | diamante + Protección IV | 0,3 | 1,1 | 1,9 |
 | Cráneo del Wither (8) | diamante + Protección IV | 0,8 | 2,5 | 4,4 |
-| <img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/NPCs/Crabulon/Crabulon_Head_Boss.png" width="24" height="24"> Crabulon (6) | hierro | 3,1 | 5,0 | 6,7 |
+| <img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/NPCs/Crabulon/Crabulon_Head_Boss.png" height="24"> Crabulon (6) | hierro | 3,1 | 5,0 | 6,7 |
 | Dragón (15) | diamante + Protección IV | 1,9 | 5,3 | 9,1 |
 
 ### Ataques nuevos de los jefes vanilla (Rev/Muerte)
@@ -151,10 +151,10 @@ mínimo es +2 corazones, y como vanilla no tiene cristales de vida, las frutas s
 
 | Fruta | Tier en Calamity | Receta (manzana dorada en el centro) |
 |---|---|---|
-| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/sanguine_tangerine.png" width="24" height="24"> Mandarina Sanguínea | post-jefes mecánicos | 4 lágrimas de ghast, 4 verrugas del Nether |
-| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/miracle_fruit.png" width="24" height="24"> Fruta Milagrosa | post-Plantera | 4 diamantes, 4 bayas luminosas |
-| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/tainted_cloudberry.png" width="24" height="24"> Mora Nubosa Corrompida | post-Providence | 4 fragmentos de eco, 4 de amatista |
-| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/sacred_strawberry.png" width="24" height="24"> Fresa Sagrada | post-Yharon | estrella del Nether en el centro y la manzana abajo, 3 alientos de dragón, 4 caparazones de shulker |
+| <img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/Items/PermanentBoosters/SanguineTangerine.png" height="24"> Mandarina Sanguínea | post-jefes mecánicos | 4 lágrimas de ghast, 4 verrugas del Nether |
+| <img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/Items/PermanentBoosters/MiracleFruit.png" height="24"> Fruta Milagrosa | post-Plantera | 4 diamantes, 4 bayas luminosas |
+| <img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/Items/PermanentBoosters/TaintedCloudberry.png" height="24"> Mora Nubosa Corrompida | post-Providence | 4 fragmentos de eco, 4 de amatista |
+| <img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/Items/PermanentBoosters/SacredStrawberry.png" height="24"> Fresa Sagrada | post-Yharon | estrella del Nether en el centro y la manzana abajo, 3 alientos de dragón, 4 caparazones de shulker |
 
 **Corazón Demoníaco** (Muro de Carne, en su bolsa): una **casilla de accesorio más**, la cuarta de la fila de arriba
 del inventario (en Terraria, la ranura de Experto).
@@ -164,9 +164,9 @@ del tesoro vienen en ella; el del Devastador cae al lado de cada jugador cercano
 
 | Potenciador | Efecto | Jefe vanilla | En Calamity |
 |---|---|---|---|
-| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/mushroom_plasma_root.png" width="24" height="24"> Raíz de Plasma Fúngica | Rabia +1 s | **Crabulon** | Crabulon |
-| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/infernal_blood.png" width="24" height="24"> Sangre Infernal | Rabia +1 s | Devastador | Ravager |
-| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/red_lightning_container.png" width="24" height="24"> Contenedor de Rayo Rojo | Rabia +1 s | Dragón del End | Dragonfolly |
-| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/electrolyte_gel_pack.png" width="24" height="24"> Paquete de Gel Electrolítico | Adrenalina +20 % / +5 % | **Slime God** | Slime God |
-| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/starlight_fuel_cell.png" width="24" height="24"> Celda de Combustible Estelar | Adrenalina +20 % / +5 % | Wither | Astrum Aureus |
-| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/ectoheart.png" width="24" height="24"> Ectocorazón | Adrenalina +20 % / +5 % | Warden | Polterghast: azul petróleo, almas cian, costillas pálidas y sus tentáculos turquesa |
+| <img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/Items/PermanentBoosters/MushroomPlasmaRoot.png" height="24"> Raíz de Plasma Fúngica | Rabia +1 s | **Crabulon** | Crabulon |
+| <img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/Items/PermanentBoosters/InfernalBlood.png" height="24"> Sangre Infernal | Rabia +1 s | Devastador | Ravager |
+| <img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/Items/PermanentBoosters/RedLightningContainer.png" height="24"> Contenedor de Rayo Rojo | Rabia +1 s | Dragón del End | Dragonfolly |
+| <img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/Items/PermanentBoosters/ElectrolyteGelPack.png" height="24"> Paquete de Gel Electrolítico | Adrenalina +20 % / +5 % | **Slime God** | Slime God |
+| <img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/Items/PermanentBoosters/StarlightFuelCell.png" height="24"> Celda de Combustible Estelar | Adrenalina +20 % / +5 % | Wither | Astrum Aureus |
+| <img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/Items/PermanentBoosters/Ectoheart.png" height="24"> Ectocorazón | Adrenalina +20 % / +5 % | Warden | Polterghast: azul petróleo, almas cian, costillas pálidas y sus tentáculos turquesa |

@@ -42,7 +42,7 @@ esquinas, un rubí grande al frente, esmeraldas y zafiros que brillan. Se aplast
   de Calamity. La corona y la bolsa usan sus sprites de Terraria.
 
 ## Desert Scourge
-<img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/NPCs/DesertScourge/DesertScourgeHead_Head_Boss.png" width="48" height="48"> <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/render_desert_scourge.png" height="160">
+<img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/NPCs/DesertScourge/DesertScourgeHead_Head_Boss.png" height="48"> <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/render_desert_scourge.png" height="160">
 
 El segundo jefe de Calamity: un gusano gigante del desierto, con modelo propio (cabeza con
 mandíbulas, segmentos con púas y cola). Su IA sigue `NPCs/DesertScourge/DesertScourgeHead.cs`.
@@ -88,7 +88,7 @@ mandíbulas, segmentos con púas y cola). Su IA sigue `NPCs/DesertScourge/Desert
 - **Música:** su tema original con el pack privado.
 
 ## Almeja Gigante
-<img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/NPCs/SunkenSea/GiantClam_Head_Boss.png" width="48" height="48">
+<img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/NPCs/SunkenSea/GiantClam_Head_Boss.png" height="48">
 
 El jefe del Mar Hundido de Calamity (Giant Clam, `NPCs/SunkenSea/GiantClam.cs`), justo después del Desert Scourge.
 Vive en las **Madrigueras del [Mar Hundido](Mar-Hundido)** y en el fondo de los **océanos tibios y tibios
@@ -178,7 +178,7 @@ El tercer jefe mecánico (*Skeletron Prime*): una calavera de metal con cuatro b
 - **De día** se enfurece. **Botín:** **Almas del Terror** y **Lingotes Sagrados**.
 
 ## Crabulon
-<img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/NPCs/Crabulon/Crabulon_Head_Boss.png" width="48" height="48"> <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/render_crabulon.png" height="160">
+<img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/NPCs/Crabulon/Crabulon_Head_Boss.png" height="48"> <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/render_crabulon.png" height="160">
 
 Uno de los primeros jefes de Calamity, después del Desert Scourge. Su IA sigue `NPCs/Crabulon/Crabulon.cs`.
 
@@ -343,7 +343,7 @@ cabeza da vueltas sobre sí misma.
 - **Pack privado:** las manos toman la paleta de su sprite de Terraria; la cabeza conserva la calavera vanilla.
 
 ## Slime God
-<img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/NPCs/SlimeGod/SlimeGodCore_Head_Boss.png" width="48" height="48"> <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/render_slime_god.png" height="160">
+<img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/NPCs/SlimeGod/SlimeGodCore_Head_Boss.png" height="48"> <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/render_slime_god.png" height="160">
 
 El último jefe de Calamity antes del Muro de Carne (*The Slime God*, `NPCs/SlimeGod/`): el **Núcleo** y sus dos
 **Paladines**, el Ebonian y el Crimulan.
@@ -414,7 +414,7 @@ jugadores.
 - **Pack privado:** la paleta de sus sprites de Terraria.
 
 ## Cryogen
-<img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/NPCs/Cryogen/Cryogen_Phase1_Head_Boss.png" width="48" height="48"> <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/render_cryogen.png" height="160">
+<img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/NPCs/Cryogen/Cryogen_Phase1_Head_Boss.png" height="48"> <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/render_cryogen.png" height="160">
 
 El tercer jefe de Calamity: un cubo de hielo vivo que vuela sobre la nieve, con un escudo de esquirlas
 que lo vuelve invulnerable. Su IA sigue `NPCs/Cryogen/Cryogen.cs`.
@@ -467,7 +467,7 @@ que lo vuelve invulnerable. Su IA sigue `NPCs/Cryogen/Cryogen.cs`.
 - **Música:** su tema original con el pack privado.
 
 ## Aquatic Scourge
-<img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/NPCs/AquaticScourge/AquaticScourgeHead_Head_Boss.png" width="48" height="48"> <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/render_aquatic_scourge.png" height="160">
+<img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/NPCs/AquaticScourge/AquaticScourgeHead_Head_Boss.png" height="48"> <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/render_aquatic_scourge.png" height="160">
 
 Un gusano marino enorme de escamas turquesa, con colmillos curvos de hueso. Sus segmentos alternan uno
 con aletas de hueso y uno liso. Su IA sigue `NPCs/AquaticScourge`. En Calamity vive en el Mar
@@ -499,7 +499,7 @@ Sulfúrico, y aquí también: en el [Mar Sulfúrico](Mar-Sulfurico).
 - **Música:** su tema original con el pack privado.
 
 ## Brimstone Elemental
-<img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/NPCs/BrimstoneElemental/BrimstoneElemental_Head_Boss.png" width="48" height="48"> <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/render_brimstone_elemental.png" height="160">
+<img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/NPCs/BrimstoneElemental/BrimstoneElemental_Head_Boss.png" height="48"> <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/render_brimstone_elemental.png" height="160">
 
 La elemental del azufre: una mujer de piel carmesí y pelo de llamas que emerge de un nido de rocas,
 con cristales de azufre colgando abajo. Su IA sigue `NPCs/BrimstoneElemental/BrimstoneElemental.cs`. En
@@ -583,9 +583,9 @@ los vanilla (Guardián Anciano, Wither, Dragón del End y Warden).
 | Wither | Plaguebringer Goliath: negra, con la cara de su calavera (ojos y dientes de su textura) y su columna de hueso (sin la antena) | estrella del Nether, 2–4 rosas marchitas; 1 de 7: cráneo de esqueleto wither | Celda de Combustible Estelar |
 | Dragón del End | Signus: negra con escamas grises, ojos magenta y dos cuernos arriba | 2–4 alientos de dragón, 2–4 caparazones de shulker, 4–8 perlas de ender; 1 de 7: cabeza de dragón | Contenedor de Rayo Rojo |
 | Warden | Polterghast | catalizador de sculk, 1–3 fragmentos de eco; 20 %: fragmento de disco | Ectocorazón |
-| <img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/NPCs/Cryogen/Cryogen_Phase1_Head_Boss.png" width="24" height="24"> Cryogen | la suya (Cryogen) | 10–12 Esencias de Eleum, el Alud o el Arco de Escarcha, la Piedra Criogénica o la Bengala Helada, 4–8 de hielo azul | — |
-| <img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/NPCs/AquaticScourge/AquaticScourgeHead_Head_Boss.png" width="24" height="24"> Aquatic Scourge | la suya | la Plaga de los Mares o el Electrocutor Submarino, el Emblema Acuático, 1 de 3: la Espina Corrosiva, prismarina, nautilos; 20 %: corazón del mar | — |
-| <img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/NPCs/BrimstoneElemental/BrimstoneElemental_Head_Boss.png" width="24" height="24"> Brimstone Elemental | la suya | 10–12 Esencias del Caos, la Lanza de Azufre, el Caparazón Lamido por Llamas, 1 de 3: la Piedra Rosa, crema de magma, varas de blaze | — |
+| <img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/NPCs/Cryogen/Cryogen_Phase1_Head_Boss.png" height="24"> Cryogen | la suya (Cryogen) | 10–12 Esencias de Eleum, el Alud o el Arco de Escarcha, la Piedra Criogénica o la Bengala Helada, 4–8 de hielo azul | — |
+| <img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/NPCs/AquaticScourge/AquaticScourgeHead_Head_Boss.png" height="24"> Aquatic Scourge | la suya | la Plaga de los Mares o el Electrocutor Submarino, el Emblema Acuático, 1 de 3: la Espina Corrosiva, prismarina, nautilos; 20 %: corazón del mar | — |
+| <img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/NPCs/BrimstoneElemental/BrimstoneElemental_Head_Boss.png" height="24"> Brimstone Elemental | la suya | 10–12 Esencias del Caos, la Lanza de Azufre, el Caparazón Lamido por Llamas, 1 de 3: la Piedra Rosa, crema de magma, varas de blaze | — |
 
 El huevo del Dragón no es botín y sigue apareciendo como siempre. Si al Dragón no le pegó nadie, la
 bolsa la reciben todos los que estén en el End.
@@ -639,19 +639,19 @@ obsidiana llorona), con el **Eco Encendido**, tras vencer a Plantera.
 Su bolsa trae la **Hoja de Ceniza** (espada de 22 que prende fuego), la primera **Nota de Vorhal**, **Ceniza de Eco**, fragmentos de eco y experiencia.
 
 ## Astrum Aureus
-<img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/NPCs/AstrumAureus/AstrumAureus_Head_Boss.png" width="48" height="48"> <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/render_astrum_aureus.png" height="160">
+<img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/NPCs/AstrumAureus/AstrumAureus_Head_Boss.png" height="48"> <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/render_astrum_aureus.png" height="160">
 
 La máquina que Maese Dorn mandó a investigar la infección: 2850 de vida. Se invoca **en el cráter del meteorito** con la **Baliza Astral**, tras vencer al Golem. Salta hacia ti y
 cae con una onda de **Rayos Estelares**; entre saltos dispara un abanico. A media vida salta más seguido. Su bolsa trae Astral en Bruto y Polvo Estelar.
 
 ## Astrum Deus
-<img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/NPCs/AstrumDeus/AstrumDeusHead_Head_Boss.png" width="48" height="48"> <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/render_astrum_deus.png" height="160">
+<img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/NPCs/AstrumDeus/AstrumDeusHead_Head_Boss.png" height="48"> <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/render_astrum_deus.png" height="160">
 
 El gusano que guardaba las estrellas, infectado: 3800 de vida. Se invoca **en el Cadáver Estelar** con los **Restos Celestes**, tras vencer a Astrum Aureus. Te persigue entre
 las islas y dispara Rayos Estelares; bajo la mitad de vida es más rápido y sus segmentos sueltan **minas estelares**, que frenan, quedan quietas y estallan si te acercas. A **media vida se parte en dos**: frena 2 segundos y dos gusanos más cortos te encierran desde lados opuestos, con una sola barra de vida. Su bolsa trae Lingotes Astrales, Polvo Estelar y una estrella del Nether.
 
 ## Plaguebringer Goliath
-<img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/NPCs/PlaguebringerGoliath/PlaguebringerGoliath_Head_Boss.png" width="48" height="48"> <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/render_plaguebringer_goliath.png" height="160">
+<img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/NPCs/PlaguebringerGoliath/PlaguebringerGoliath_Head_Boss.png" height="48"> <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/render_plaguebringer_goliath.png" height="160">
 
 La abeja de guerra de Maese Dorn que la plaga corrompió (diseño propio): 3100 de vida, después del Golem. Se invoca **en la jungla** con la
 **Colmena Infectada** (4 Celdas de Plaga y un bloque de panal), solo si ya cayó el Golem. Fuera de la jungla se enfurece: todo va más rápido.
