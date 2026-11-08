@@ -29,6 +29,8 @@ cambiar todos los bloques del mundo de una vez: la Mena Desencantada se vuelve c
 que nunca picas en vano.
 
 ## Wyvern
+<img src="https://terraria.wiki.gg/images/Wyvern.png?8fa8f8" width="48" height="48">
+
 En **modo difícil**, si andas a la altura de las islas puede aparecer una **Wyvern**: un dragón largo y blanco que te persigue
 en el aire y te pasa de largo. La mueve el mismo motor que los gusanos, el daño a cualquier parte va a la cabeza y se va si
 te alejas. Al morir te da **3 a 5 Almas del Vuelo** directo al inventario, y con ellas se hacen las

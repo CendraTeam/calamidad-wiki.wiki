@@ -136,8 +136,8 @@ Vorhal sigue vivo. Es quien escribe las notas que encuentra el jugador. Primero 
 | --- | --- | --- |
 | Inicio | Rey Slime, Ojo, Crabulon, Abeja Reina | Cómo está Cendra hoy |
 | Antes del Muro | Perforadores, Slime God, Esqueletron | Los dioses muertos y la Orden |
-| Muro de Carne | Se libera la esencia | Por qué cambia el mundo |
-| Cryogen | El Arcimago, liberado | La primera vez que se nombra a Ashka |
+| <img src="https://terraria.wiki.gg/images/Map_Icon_Wall_of_Flesh.png?670a42" width="24" height="24"> Muro de Carne | Se libera la esencia | Por qué cambia el mundo |
+| <img src="https://calamitymod.wiki.gg/images/Cryogen_map.png?a96d3d" width="24" height="24"> Cryogen | El Arcimago, liberado | La primera vez que se nombra a Ashka |
 | Riscos de Azufre | Elemental de Azufre (ya existe) | La caída de Ardena |
 | Mecánicos | Destructor, Gemelos, Esqueletron Mayor | Las almas en las máquinas de Dorn |
 | Tras Plantera | **Eco de Ashka**, de noche, cerca de un portal en ruinas | Que hubo una mujer detrás de esas ruinas |

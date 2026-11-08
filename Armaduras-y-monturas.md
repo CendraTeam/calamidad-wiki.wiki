@@ -32,10 +32,10 @@ herrería, como la netherita.
 
 | Pieza | Protección | Durabilidad |
 |---|---|---|
-| Casco Fundido | 4 | 450 |
-| Coraza Fundida | 8 | 650 |
-| Grebas Fundidas | 7 | 610 |
-| Botas Fundidas (en Terraria no hay; se agregaron como en la Wulfrum) | 3 | 530 |
+| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/molten_helmet.png" width="24" height="24"> Casco Fundido | 4 | 450 |
+| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/molten_breastplate.png" width="24" height="24"> Coraza Fundida | 8 | 650 |
+| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/molten_greaves.png" width="24" height="24"> Grebas Fundidas | 7 | 610 |
+| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/molten_boots.png" width="24" height="24"> Botas Fundidas (en Terraria no hay; se agregaron como en la Wulfrum) | 3 | 530 |
 
 - **Bono del set** (las 4 piezas): **+17 % de daño cuerpo a cuerpo** e **inmunidad a los suelos calientes**
   (bloques de magma, fogatas y fuego), como la inmunidad a los bloques de fuego de Terraria. La lava sigue
@@ -79,6 +79,8 @@ Protección 2/6/5/2, como la de hierro, pero **fuerte bajo el agua**:
   3 s.
 
 ## Armadura de Estatigel (Calamity)
+<img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/statigel_armor.png" width="48" height="48">
+
 La armadura del [Slime God](Jefes#slime-god), de **Gel Purificado** (de su bolsa) y **Gel Contaminado** (de los
 Slimes Contaminados Crimulan): la de hierro vanilla en rosa y violeta de gel sobre azul oscuro. Protección 4/8/7/4,
 por encima de la Fundida (en Calamity, el casco de cuerpo a cuerpo: 9/10/8 de defensa).
@@ -107,10 +109,10 @@ palmeras de la orilla). Va entre la Wulfrum y la Fundida, con la protección de 
 
 | Pieza | Protección | Durabilidad | Receta |
 |---|---|---|---|
-| Casco Sulfúrico | 2 | 180 | 4 escamas y 1 tronco |
-| Coraza Sulfúrica | 6 | 260 | 7 escamas y 1 tronco |
-| Grebas Sulfúricas | 5 | 245 | 6 escamas y 1 tronco |
-| Botas Sulfúricas (en Calamity no hay; como en la Wulfrum) | 2 | 210 | 2 escamas y 2 troncos |
+| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/sulphurous_helmet.png" width="24" height="24"> Casco Sulfúrico | 2 | 180 | 4 escamas y 1 tronco |
+| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/sulphurous_breastplate.png" width="24" height="24"> Coraza Sulfúrica | 6 | 260 | 7 escamas y 1 tronco |
+| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/sulphurous_leggings.png" width="24" height="24"> Grebas Sulfúricas | 5 | 245 | 6 escamas y 1 tronco |
+| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/sulphurous_boots.png" width="24" height="24"> Botas Sulfúricas (en Calamity no hay; como en la Wulfrum) | 2 | 210 | 2 escamas y 2 troncos |
 
 - **Casco:** respiras bajo el agua.
 - **Bono del set** (las 4 piezas), como en Calamity:
@@ -169,10 +171,14 @@ y la dureza propia en todos los modos; ver [Daño a la defensa](Dificultad-y-com
   que se renueva mientras sigas pegando.
 
 ## Silla de Gelatina (montura)
+<img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/gelatinous_pillion.png" width="48" height="48">
+
 Botín de la Reina Slime. Clic derecho la invoca y te sienta en ella; otro clic derecho la guarda. Salta con rebotes altos y, al caer desde más de
 1,5 bloques, golpea con 8 de daño a los monstruos a menos de 3,5 bloques.
 
 ## Brimrosa (montura)
+<img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/brimrose.png" width="48" height="48">
+
 La **Brimrose** de Calamity: una rosa de azufre que flota sobre una llama y te lleva volando. Es la montura
 de los Riscos de Azufre.
 

@@ -59,6 +59,8 @@ Con Champiñones Brillantes y Lingotes de Piedra Infernal se hace la **Champiñi
 Champiñón** y el **Hammush**: ver [Armas y accesorios](Armas-y-accesorios#armas-de-champiñón-terraria).
 
 ## Crabulon
+<img src="https://calamitymod.wiki.gg/images/Crabulon_map.png?fd78c5" width="48" height="48">
+
 El **Brote de Decapodita** se craftea con **8 Champiñones Brillantes y liquen luminoso** (en Calamity, 50
 Champiñones Brillantes en un altar demoníaco) y solo funciona en este bioma o en un campo de champiñones vanilla.
 Ver [Jefes](Jefes#crabulon).

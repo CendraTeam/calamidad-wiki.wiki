@@ -13,7 +13,7 @@ Como en Terraria, decide qué tan raro es lo que sale.
 | Caña de pescar | 20 (la de madera de Terraria con un cebo, porque en Minecraft no hay cebo) |
 | [Cañas de Calamity](#cañas) | 25 a 40 |
 | Suerte Marina | +10 por nivel |
-| Poción de Pesca | +15 |
+| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/fishing_potion.png" width="24" height="24"> Poción de Pesca | +15 |
 | Lluvia | ×1,2 |
 
 Atracción no cambia el poder: hace que piquen antes, como en vanilla.
@@ -26,9 +26,9 @@ Marina, Atracción, Irrompibilidad, Reparación) y se arreglan en el yunque con 
 
 | Caña | Poder | Lo suyo |
 |---|---|---|
-| Caña Wulfrum | 25 | pesca Chatarra Wulfrum (1 de cada 5 capturas) y Núcleos de Energía (1 de 15) |
-| Caña Naval | 35 | el anzuelo electrocuta a los monstruos que tiene cerca (2 de daño por segundo) |
-| Caña de la Garza | 40 | ×1,1 de poder en el cielo (con el anzuelo a la altura de las islas flotantes) |
+| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/wulfrum_rod.png" width="24" height="24"> Caña Wulfrum | 25 | pesca Chatarra Wulfrum (1 de cada 5 capturas) y Núcleos de Energía (1 de 15) |
+| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/navy_rod.png" width="24" height="24"> Caña Naval | 35 | el anzuelo electrocuta a los monstruos que tiene cerca (2 de daño por segundo) |
+| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/heron_rod.png" width="24" height="24"> Caña de la Garza | 40 | ×1,1 de poder en el cielo (con el anzuelo a la altura de las islas flotantes) |
 
 En Bedrock solo se pesca con la caña vanilla, así que al tomar una de estas en la mano se vuelve una caña de pescar con
 su nombre y su poder (en la descripción); al cambiar de casilla vuelve a ser la propia, con su desgaste y sus

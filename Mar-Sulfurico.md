@@ -83,6 +83,8 @@ Además de las escamas sueltan **Fósil Corroído**, con el que se hace el **Ca�
 Escama): clic derecho, tres metrallas de 9 de daño en abanico.
 
 ## Aquatic Scourge
+<img src="https://calamitymod.wiki.gg/images/Aquatic_Scourge_map.png?1cdd2d" width="48" height="48">
+
 El **Marisco** solo lo atrae en el Mar Sulfúrico. Si su objetivo sale del Mar Sulfúrico y no está en el agua, se
 enfurece. Ver [Jefes](Jefes#aquatic-scourge).
 
