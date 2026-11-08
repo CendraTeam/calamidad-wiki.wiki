@@ -182,6 +182,8 @@ se gastan al picarlo (2 de daño); si no hay ninguno, se van solas.
 Con el pack privado, los íconos son los sprites de Terraria.
 
 ## Muro de Carne (Terraria y Calamity)
+<img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/render_wall_of_flesh.png" height="160">
+
 De su bolsa sale una de las armas (Calamity tiene 8; aquí, las de cuerpo a cuerpo y la de distancia: lo mágico y lo de
 invocación no se suma). El daño, con la regla de siempre: 4 + el de Calamity ÷ 10.
 - **Rompedora** (*Breaker Blade*, 20 de daño): el espadón de Terraria, que Calamity sube a 160.
@@ -198,6 +200,8 @@ Torrencial** (llama o corta la lluvia), el **Anuro Negro** (burbujas y plancton 
 las casillas de accesorio o en la segunda mano.
 
 ## Slime God (Calamity)
+<img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/NPCs/SlimeGod/SlimeGodCore_Head_Boss.png" width="48" height="48"> <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/render_slime_god.png" height="160">
+
 Sus armas (el Bláster Sobrecargado y los tomos Abisal y Sobrenatural) se sacaron: lo mágico tipo grimorio y las pistolas
 no encajan en Minecraft. De él queda el Gel Purificado para la [Armadura de Estatigel](Armaduras-y-monturas).
 

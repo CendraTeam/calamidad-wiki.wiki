@@ -53,11 +53,11 @@ Calamity tiene dieciséis; alcanzan **seis**, dibujados con cubos y láminas com
 | Enemigo | Dónde | Idea |
 | --- | --- | --- |
 | Slime Astral | Cráter e islas | El básico. Slime vanilla recoloreado |
-| Mantis Astral | Cráter e islas | Salta y corta |
-| Nova | Islas | Vuela, se acerca y explota |
-| Astralachnea | Islas | Araña que trepa y escupe |
-| Hadarian | Islas | Vuela y dispara |
-| Atlas | Islas grandes | Cuerpo a cuerpo pesado, casi un minijefe |
+| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/render_astral_mantis.png" height="32"> Mantis Astral | Cráter e islas | Salta y corta |
+| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/render_nova.png" height="32"> Nova | Islas | Vuela, se acerca y explota |
+| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/render_astralachnea.png" height="32"> Astralachnea | Islas | Araña que trepa y escupe |
+| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/render_hadarian.png" height="32"> Hadarian | Islas | Vuela y dispara |
+| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/render_atlas.png" height="32"> Atlas | Islas grandes | Cuerpo a cuerpo pesado, casi un minijefe |
 
 ## Equipo
 

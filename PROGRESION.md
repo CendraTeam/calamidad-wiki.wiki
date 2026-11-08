@@ -67,32 +67,32 @@ Calamidad tienen ×1,25.
 
 | Jefe | Vida (Normal) | Golpes seguidos (Normal) | Daño de contacto |
 |---|---|---|---|
-| Rey Slime | 600 | 20 s | 5 (solo en el aire) |
-| Desert Scourge | 900 | 30 s | cabeza 6, cuerpo 3 |
-| Almeja Gigante | 950 | 31 s | 7 al caer en el pisotón |
-| Ojo de Cthulhu | 980 | 32 s | 6 / 7 / 8 según la fase |
-| Crabulon | 1000 | 33 s | 6 (el Salto Colosal, 8) |
-| Cerebro de Cthulhu | 1000 + 12 Creepers de 14 | 38 s | 6 / 7; Creepers 4 |
+| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/render_king_slime.png" height="32"> Rey Slime | 600 | 20 s | 5 (solo en el aire) |
+| <img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/NPCs/DesertScourge/DesertScourgeHead_Head_Boss.png" width="24" height="24"> Desert Scourge | 900 | 30 s | cabeza 6, cuerpo 3 |
+| <img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/NPCs/SunkenSea/GiantClam_Head_Boss.png" width="24" height="24"> Almeja Gigante | 950 | 31 s | 7 al caer en el pisotón |
+| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/render_eye_of_cthulhu.png" height="32"> Ojo de Cthulhu | 980 | 32 s | 6 / 7 / 8 según la fase |
+| <img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/NPCs/Crabulon/Crabulon_Head_Boss.png" width="24" height="24"> Crabulon | 1000 | 33 s | 6 (el Salto Colosal, 8) |
+| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/render_brain_of_cthulhu.png" height="32"> Cerebro de Cthulhu | 1000 + 12 Creepers de 14 | 38 s | 6 / 7; Creepers 4 |
 | Perforadores | 600 + gusanos de 135, 160 y 295 | 39 s | Colmena 6 sin gusanos; gusanos 4–6 |
 | Guardián Anciano | 1200 | 39 s | vanilla (y su Rayo del Anciano) |
-| Abeja Reina | 1250 | 41 s | 7 (8 al embestir); abejas 2, aguijones 3 |
-| Esqueletron | 1400 + 2 manos de 140 (casi inmune con manos) | 46 s | 7 (9 girando, 30 de día); manos 6 |
-| Slime God | 820 + 780 (Paladines; se dividen a la mitad) | 52 s | Paladines 6 en el aire (las mitades 5); bolas 3 |
-| Muro de Carne | 1700 | 56 s | el anillo 10; rayos 5; Hambrientos 4; la lengua 6 |
-| Reina Slime | 1750 | 57 s | 9 en el aire; la onda al caer 10; púas 6 |
-| Cryogen | 1800 | 59 s | 8 (escudo 5) |
-| Aquatic Scourge | 2100 | 69 s | cabeza 9, cuerpo 5 |
-| Brimstone Elemental | 2400 | 79 s (más su 20 % de reducción) | 10 |
-| El Destructor | 2600 | 85 s (cualquier segmento cuenta) | cabeza 10, cuerpo 6; láseres 6 |
+| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/render_queen_bee.png" height="32"> Abeja Reina | 1250 | 41 s | 7 (8 al embestir); abejas 2, aguijones 3 |
+| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/render_skeletron.png" height="32"> Esqueletron | 1400 + 2 manos de 140 (casi inmune con manos) | 46 s | 7 (9 girando, 30 de día); manos 6 |
+| <img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/NPCs/SlimeGod/SlimeGodCore_Head_Boss.png" width="24" height="24"> Slime God | 820 + 780 (Paladines; se dividen a la mitad) | 52 s | Paladines 6 en el aire (las mitades 5); bolas 3 |
+| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/render_wall_of_flesh.png" height="32"> Muro de Carne | 1700 | 56 s | el anillo 10; rayos 5; Hambrientos 4; la lengua 6 |
+| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/render_queen_slime.png" height="32"> Reina Slime | 1750 | 57 s | 9 en el aire; la onda al caer 10; púas 6 |
+| <img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/NPCs/Cryogen/Cryogen_Phase1_Head_Boss.png" width="24" height="24"> Cryogen | 1800 | 59 s | 8 (escudo 5) |
+| <img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/NPCs/AquaticScourge/AquaticScourgeHead_Head_Boss.png" width="24" height="24"> Aquatic Scourge | 2100 | 69 s | cabeza 9, cuerpo 5 |
+| <img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/NPCs/BrimstoneElemental/BrimstoneElemental_Head_Boss.png" width="24" height="24"> Brimstone Elemental | 2400 | 79 s (más su 20 % de reducción) | 10 |
+| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/render_destroyer.png" height="32"> El Destructor | 2600 | 85 s (cualquier segmento cuenta) | cabeza 10, cuerpo 6; láseres 6 |
 | Los Gemelos | 1330 cada uno | 87 s entre los dos | contacto 9 y 12 en la fase 2; láseres y Llamas Malditas 7 |
-| Esqueletron Mayor | 1700 + 245 por brazo | 88 s con sus cuatro brazos | cabeza 9 (13 girando), sierra 10, prensa 9; rockets 7 y 5 de explosión; láseres 6 |
-| Plantera | 2680 + 8 tentáculos de 14 | 88 s (más lo que tarden sus tentáculos) | 11 / 15 con la flor; tentáculos 8; semillas 6–8 |
+| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/render_skeletron_prime.png" height="32"> Esqueletron Mayor | 1700 + 245 por brazo | 88 s con sus cuatro brazos | cabeza 9 (13 girando), sierra 10, prensa 9; rockets 7 y 5 de explosión; láseres 6 |
+| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/render_plantera.png" height="32"> Plantera | 2680 + 8 tentáculos de 14 | 88 s (más lo que tarden sus tentáculos) | 11 / 15 con la flor; tentáculos 8; semillas 6–8 |
 | Wither | 2700 | 89 s | vanilla |
-| Eco de Ashka | 2720 + 2 ecos de 300 (invulnerable con ellos) | 90 s (más los ecos) | contacto 11; rayos 9; ecos 9 |
-| Golem | 2750 + 2 puños de 240 (la mitad de daño con puños) | 90 s (más los puños) | 12 en el aire; onda 11; puños 13; fuego 8, láseres 9 |
-| Astrum Aureus | 2850 | 93 s | 13 en el aire; rayos 10 |
-| Plaguebringer Goliath | 3100 | 102 s | 13 (16 al embestir); misiles 10, aguijones 7, bombas 8 |
-| Astrum Deus | 3800 (cualquier segmento cuenta) | 125 s | cabeza 14, cuerpo 8; rayos 10 |
+| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/render_ashka_echo.png" height="32"> Eco de Ashka | 2720 + 2 ecos de 300 (invulnerable con ellos) | 90 s (más los ecos) | contacto 11; rayos 9; ecos 9 |
+| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/render_golem.png" height="32"> Golem | 2750 + 2 puños de 240 (la mitad de daño con puños) | 90 s (más los puños) | 12 en el aire; onda 11; puños 13; fuego 8, láseres 9 |
+| <img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/NPCs/AstrumAureus/AstrumAureus_Head_Boss.png" width="24" height="24"> Astrum Aureus | 2850 | 93 s | 13 en el aire; rayos 10 |
+| <img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/NPCs/PlaguebringerGoliath/PlaguebringerGoliath_Head_Boss.png" width="24" height="24"> Plaguebringer Goliath | 3100 | 102 s | 13 (16 al embestir); misiles 10, aguijones 7, bombas 8 |
+| <img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/NPCs/AstrumDeus/AstrumDeusHead_Head_Boss.png" width="24" height="24"> Astrum Deus | 3800 (cualquier segmento cuenta) | 125 s | cabeza 14, cuerpo 8; rayos 10 |
 | Dragón del End | 5000 | 164 s | vanilla |
 | Warden | 5500 | 180 s | vanilla |
 
@@ -115,12 +115,12 @@ Cultista y el Señor de la Luna) tienen su lugar reservado:
 
 | Jefe | Peso en Calamity | Antes | Ahora |
 |---|---|---|---|
-| Golem | 12,8 | 2750 | 2750 (sin cambio) |
-| Astrum Aureus | 12,85 | 2780 | 2850 |
-| Plaguebringer Goliath | después del Golem | — | 3100 |
+| <img src="https://raw.githubusercontent.com/wiki/rodrigodeff/calamidad-wiki/images/render_golem.png" height="32"> Golem | 12,8 | 2750 | 2750 (sin cambio) |
+| <img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/NPCs/AstrumAureus/AstrumAureus_Head_Boss.png" width="24" height="24"> Astrum Aureus | 12,85 | 2780 | 2850 |
+| <img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/NPCs/PlaguebringerGoliath/PlaguebringerGoliath_Head_Boss.png" width="24" height="24"> Plaguebringer Goliath | después del Golem | — | 3100 |
 | Duke Fishron (falta, opcional) | después del Golem | — | 3300 (reservado) |
 | Lunatic Cultist (falta) | antes de Astrum Deus | — | 3500 (reservado) |
-| Astrum Deus | 17 | 2900 | 3800 (las dos mitades, una sola barra) |
+| <img src="https://raw.githubusercontent.com/CalamityTeam/CalamityModPublic/1a8cebd27ec5615316b78f71973446b5528d2b78/NPCs/AstrumDeus/AstrumDeusHead_Head_Boss.png" width="24" height="24"> Astrum Deus | 17 | 2900 | 3800 (las dos mitades, una sola barra) |
 | Señor de la Luna (falta) | después de Astrum Deus | — | 4500 (reservado) |
 | Dragón del End (Dragonfolly) | 18,6 | 2800 | 5000 |
 | Warden (Polterghast) | 20 | 3000 | 5500 |
